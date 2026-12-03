@@ -1,0 +1,26 @@
+version: 2
+
+sources:
+  - name: movielens
+    database: MOVIELENS
+    schema: raw
+    description: "This source contains the raw data from the MovieLens dataset."
+    tables:
+      - name: r_movies
+        identifier: raw_movies
+        description: "This table contains the raw movie data from the MovieLens dataset."
+      - name: r_links
+        identifier: raw_links
+        description: "This table contains the raw links data from the MovieLens dataset."
+      - name: r_genome_tags
+        identifier: raw_genome_tags
+        description: "This table contains the raw genome tags data from the MovieLens dataset."
+      - name: r_genome_scores
+        identifier: raw_genome_scores
+        description: "This table contains the raw genome scores data from the MovieLens dataset."
+      - name: r_ratings
+        identifier: raw_ratings
+        description: "This table contains the raw ratings data from the MovieLens dataset."
+      - name: r_tags
+        identifier: raw_tags
+        description: "This table contains the raw tags data from the MovieLens dataset."
